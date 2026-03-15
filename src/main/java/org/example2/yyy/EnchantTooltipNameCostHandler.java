@@ -88,7 +88,7 @@ public final class EnchantTooltipNameCostHandler {
         }
     }
 
-    private static Component formatEnchantment(Enchantment enchantment, int level) {
+    static Component formatEnchantment(Enchantment enchantment, int level) {
         MutableComponent base = enchantment.description().copy();
         if (level > 0) {
             return base.append(" ").append(Component.translatable("enchantment.level." + level));

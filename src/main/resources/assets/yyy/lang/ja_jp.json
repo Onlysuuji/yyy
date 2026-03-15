@@ -1,4 +1,5 @@
 {
   "config.yyy.enchant_tooltip.enabled": "エンチャントツールチップを有効化",
+  "config.yyy.enchant_table_text.enabled": "エンチャント台の文字を候補名に置き換える",
   "tooltip.yyy.enchant_clues": "エンチャント候補"
 }

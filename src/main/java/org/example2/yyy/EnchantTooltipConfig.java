@@ -14,6 +14,11 @@ public final class EnchantTooltipConfig {
             .translation("config.yyy.enchant_tooltip.enabled")
             .define("enabled", true);
 
+    public static final ModConfigSpec.BooleanValue REPLACE_TABLE_TEXT = BUILDER
+            .comment("Replace the enchanting table's random glyph text with the actual enchantment clue names.")
+            .translation("config.yyy.enchant_table_text.enabled")
+            .define("replace_table_text", true);
+
     static {
         BUILDER.pop();
     }

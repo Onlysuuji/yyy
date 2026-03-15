@@ -1,4 +1,5 @@
 {
   "config.yyy.enchant_tooltip.enabled": "Enable enchant tooltip",
+  "config.yyy.enchant_table_text.enabled": "Replace enchanting table text with enchantment names",
   "tooltip.yyy.enchant_clues": "Enchant Clues"
 }
