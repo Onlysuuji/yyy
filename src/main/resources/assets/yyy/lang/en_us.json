@@ -1,5 +1,4 @@
 {
-  "itemGroup.yyy": "Example Mod Tab",
-  "block.yyy.example_block": "Example Block",
-  "item.yyy.example_item": "Example Item"
+  "config.yyy.enchant_tooltip.enabled": "Enable enchant tooltip",
+  "tooltip.yyy.enchant_clues": "Enchant Clues"
 }
